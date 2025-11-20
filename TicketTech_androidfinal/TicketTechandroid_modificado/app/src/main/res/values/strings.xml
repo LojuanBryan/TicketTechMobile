@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">TicketTech</string>
+
+    <!-- Login -->
+    <string name="login_titulo">TicketTech</string>
+    <string name="login_subtitulo">Faça login para continuar</string>
+    <string name="login_email">Email</string>
+    <string name="login_senha">Senha</string>
+    <string name="login_entrar">Entrar</string>
+    <string name="login_cadastrar">Não tem conta? Cadastre-se</string>
+
+    <!-- Cadastro -->
+    <string name="cadastro_titulo">Criar Conta</string>
+    <string name="cadastro_nome">Nome completo</string>
+    <string name="cadastro_email">Email</string>
+    <string name="cadastro_senha">Senha</string>
+    <string name="cadastro_confirmar_senha">Confirmar senha</string>
+    <string name="cadastro_botao">Cadastrar</string>
+    <string name="cadastro_voltar">Voltar</string>
+
+    <!-- Home -->
+    <string name="home_bem_vindo">Olá, %s!</string>
+    <string name="home_livros_total">%d livros cadastrados</string>
+    <string name="home_emprestimos">%d empréstimos ativos</string>
+    <string name="home_menu_titulo">Menu Principal</string>
+    <string name="home_ver_livros">Ver Livros</string>
+    <string name="home_ver_livros_desc">Buscar e emprestar livros</string>
+    <string name="home_meus_emprestimos">Meus Empréstimos</string>
+    <string name="home_meus_emprestimos_desc">Gerenciar devoluções</string>
+    <string name="home_cadastrar_livro">Cadastrar Livro</string>
+    <string name="home_cadastrar_livro_desc">Adicionar novo livro ao acervo</string>
+
+    <!-- Livros -->
+    <string name="livros_titulo">Livros Disponíveis</string>
+    <string name="livros_buscar">Buscar livro ou autor...</string>
+    <string name="livros_disponivel">%d disponíveis</string>
+    <string name="livros_indisponivel">Indisponível</string>
+
+    <!-- Empréstimos -->
+    <string name="emprestimos_titulo">Meus Empréstimos</string>
+    <string name="emprestimos_vazio">Nenhum empréstimo encontrado</string>
+    <string name="emprestimos_devolver">Devolver Livro</string>
+    <string name="emprestimos_status_ativo">Ativo</string>
+    <string name="emprestimos_status_atrasado">Atrasado</string>
+    <string name="emprestimos_status_devolvido">Devolvido</string>
+
+    <!-- Menu -->
+    <string name="menu_logout">Sair</string>
+    <string name="menu_perfil">Perfil</string>
+
+    <!-- Mensagens -->
+    <string name="msg_campos_obrigatorios">Preencha todos os campos obrigatórios</string>
+    <string name="msg_sucesso_cadastro">Cadastro realizado com sucesso!</string>
+    <string name="msg_erro_cadastro">Erro ao cadastrar</string>
+    <string name="msg_login_sucesso">Bem-vindo, %s!</string>
+    <string name="msg_login_erro">Email ou senha incorretos</string>
+    <string name="msg_acesso_negado">Acesso negado</string>
+    <string name="msg_confirmar_exclusao">Deseja realmente excluir?</string>
+    <string name="msg_sim">Sim</string>
+    <string name="msg_nao">Não</string>
+    <string name="msg_confirmar_devolucao">Confirmar devolução do livro?</string>
+    <string name="msg_confirmar_emprestimo">Deseja emprestar este livro?</string>
+    <string name="msg_prazo_devolucao">Prazo de devolução: %d dias</string>
+    <string name="msg_limite_emprestimos">Você atingiu o limite de empréstimos simultâneos</string>
+</resources>
